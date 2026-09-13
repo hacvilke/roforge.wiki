@@ -9,6 +9,7 @@ Open source (MIT), with a [Robux-funded Pro tier](RoForge-Pro).
 - [Getting Started](Getting-Started) — install + first session in 3 minutes
 - [Connecting to Studio](Connecting-to-Studio) — the two ways (MCP / bridge plugin), tokens, troubleshooting
 - [RoForge Pro](RoForge-Pro) — free vs Pro, where to buy, the open-core boundary
+- [Plugins](Plugins) — the strict declarative (JSON-only) plugin system
 - [Development](Development) — contributing, test battery, Luau gotchas
 - [Roadmap](Roadmap) — what's next
 
@@ -36,3 +37,5 @@ roforge                              # TUI in your project directory
   place (`forge_*` tools — tree, scripts, run Luau, screenshots the model can
   see), with approval gates on destructive actions.
 - **Free tiers work out of the box**: `roforge providers` shows your keys.
+- **Extend it**: drop a JSON file in `plugins/` — declarative-only tools, no
+  code fields, so a plugin can't contain malicious intent by construction.

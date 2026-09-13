@@ -16,16 +16,17 @@ Full checklist + conventions live in [`CONTRIBUTING.md`](https://github.com/hacv
 From the repo root:
 
 ```sh
-# 1. CLI tests (94: agent loops, providers, bridge, TUI, pro, install)
+# 1. CLI tests (114: agent loops, providers, bridge, TUI, pro, plugins, install)
 (cd cli && npm test)
 
 # 2. Offline end-to-end demo
 (cd cli && node demo/e2e-demo.mjs)
 
 # 3. Luau syntax gate — no SyntaxError allowed in any .lua
+#    (use the luau-analyze BINARY; `luau --analyze` is not a real flag)
 luau-analyze <each file in studio-bridge/src client/src hq/src>
 
-# 4. Pro entitlement (35 checks, standalone luau, no Roblox)
+# 4. Pro entitlement + ProModuleLoader seam (60 checks, standalone luau, no Roblox)
 (cd studio-bridge && node test/validate_pro.mjs ../bin/luau)
 
 # 5. PNG / DEFLATE validators (pixel-verified / byte-exact vs node:zlib)
