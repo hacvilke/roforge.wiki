@@ -22,9 +22,9 @@ prioritizing. Open an issue (or a PR!) to push something up — especially
    Shipped as a closed ModuleScript the plugin `require`s when Pro is active;
    the MIT seams stay open. Terms: `LICENSE-PRO.md`.
 2. **Account-side launch** (maintainer's Roblox account): publish the
-   RoForge HQ experience, the 499 R$ game pass + 199 R$/month dev product,
-   and the plugin to the Roblox marketplace. `roforge pro` flips to real
-   entitlements the moment the ids are wired.
+   RoForge HQ experience, the 999 R$ one-time game pass, and the plugin to
+   the Roblox marketplace. `roforge pro` flips to real entitlements the
+   moment the pass id is wired.
 3. **Deflate speed tuning** — chain/window tuning for large viewport frames
    (~1.3s per 2.36 MB frame today).
 4. **More tools (on request)** — camera/frame capture options, rename/move

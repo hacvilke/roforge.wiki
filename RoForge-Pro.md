@@ -1,9 +1,9 @@
 # RoForge Pro
 
 RoForge is **open-core**: the agent, all 25 `forge_*` Studio tools, and the
-Pro *entitlement check* are MIT. **RoForge Pro** is a Robux unlock (one-time
-game pass, or monthly dev product) that raises limits and enables advanced
-features. No account with us — ownership is checked **inside Studio** via
+Pro *entitlement check* are MIT. **RoForge Pro** is a one-time Robux game
+pass (~999 R$) that raises limits and enables advanced features. No account
+with us, no subscription — ownership is checked **inside Studio** via
 `MarketplaceService`.
 
 ## Free vs Pro
@@ -28,11 +28,11 @@ The plugin dock also shows a FREE/PRO badge.
 ## Getting Pro
 
 1. **RoForge HQ** — the purchase experience (starter place in `hq/`, with a
-   step-by-step README). The maintainer creates the products; users buy the
-   **RoForge Pro** game pass (499 R$, one-time) or **Pro month** (199 R$,
-   re-purchasable) there.
-2. The bridge plugin needs the product ids to check ownership: paste
-   **Pro Game Pass ID** / **Pro Dev Product ID** into the plugin dock → Save.
+   step-by-step README). The maintainer creates the pass; users buy the
+   **RoForge Pro** game pass (999 R$, one-time) there.
+2. The bridge plugin needs the pass id to check ownership: paste
+   **Pro Game Pass ID** into the plugin dock → Save. (The **Pro Dev Product
+   ID** field remains for a future team/subscription product.)
 3. Your Studio session detects ownership automatically (60s cache).
 
 No refund-friendly surprises: Pro is a personal, non-transferable *use*
